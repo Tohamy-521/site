@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>شركة Future Vision</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: #f9f9f9;
+            color: #333;
+            direction: rtl;
+        }
+
+        header {
+            background: linear-gradient(to left, #0f2027, #203a43, #2c5364);
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?fit=crop&w=1600&q=80') center/cover;
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        section {
+            padding: 60px 30px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section h3 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 30px;
+            color: #2c5364;
+        }
+
+        .services,
+        .team {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .card img {
+            width: 60px;
+            margin-bottom: 15px;
+        }
+
+        .card h4 {
+            margin-bottom: 10px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        form input,
+        form textarea,
+        form button {
+            padding: 12px;
+            font-size: 16px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        form button {
+            background: #203a43;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #2c5364;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 600px) {
+            .hero h2 {
+                font-size: 28px;
+            }
+
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav a {
+                margin: 10px 0;
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Future Vision</h1>
+        <nav>
+            <a href="#home">الرئيسية</a>
+            <a href="#services">خدماتنا</a>
+            <a href="#about">من نحن</a>
+            <a href="#team">فريقنا</a>
+            <a href="#contact">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <div class="hero" id="home">
+        <div>
+            <h2>نحو رؤيتك الرقمية المستقبلية</h2>
+            <p>نحن شركة متخصصة في التسويق الإلكتروني وتصميم المواقع وتحليل البيانات</p>
+        </div>
+    </div>
+
+    <section id="services">
+        <h3>خدماتنا</h3>
+        <div class="services">
+            <div class="card">
+                <img src="https://cdn-icons-png.flaticon.com/512/1087/1087922.png" />
+                <h4>تصميم المواقع</h4>
+                <p>نقوم بتصميم مواقع احترافية متوافقة مع الهواتف.</p>
+            </div>
+            <div class="card">
+                <img src="https://cdn-icons-png.flaticon.com/512/3208/3208752.png" />
+                <h4>إعلانات ممولة</h4>
+                <p>ننفذ حملات إعلانية على فيسبوك وجوجل بجودة عالية.</p>
+            </div>
+            <div class="card">
+                <img src="https://cdn-icons-png.flaticon.com/512/2921/2921222.png" />
+                <h4>إدارة السوشيال ميديا</h4>
+                <p>ندير صفحاتك بشكل احترافي مع تقارير وتحليلات دورية.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h3>من نحن</h3>
+        <p style="text-align:center;">
+            Future Vision هي شركة عربية تأسست عام 2020، متخصصة في تطوير الحلول الرقمية للمؤسسات والأفراد. نمتلك فريقًا
+            بخبرة واسعة في التسويق، البرمجة، وتحليل السوق.
+        </p>
+    </section>
+
+    <section id="team">
+        <h3>فريقنا</h3>
+        <div class="team">
+            <div class="card">
+                <img src="https://cdn-icons-png.flaticon.com/512/147/147144.png" />
+                <h4>محمد التهامي</h4>
+                <p>مبرمج ومطور مواقع</p>
+            </div>
+            <div class="card">
+                <img src="https://cdn-icons-png.flaticon.com/512/147/147142.png" />
+                <h4>آية حسن</h4>
+                <p>خبيرة تسويق رقمي</p>
+            </div>
+            <div class="card">
+                <img src="https://cdn-icons-png.flaticon.com/512/147/147140.png" />
+                <h4>أحمد جمال</h4>
+                <p>مصمم جرافيك</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h3>تواصل معنا</h3>
+        <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="الاسم" required />
+            <input type="email" placeholder="البريد الإلكتروني" required />
+            <textarea rows="5" placeholder="رسالتك" required></textarea>
+            <button type="submit">إرسال</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2025 شركة Future Vision | تصميم المهندس محمد التهامي
+    </footer>
+
+    <script>
+        function submitForm(e) {
+            e.preventDefault();
+            alert("تم إرسال رسالتك بنجاح! سنتواصل معك قريبًا.");
+        }
+    </script>
+
+</body>
+
+</html>

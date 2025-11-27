@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eltohamy Code | Professional Software Solutions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: #1e1e2f;
+            color: #fff;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00c8ff;
+        }
+
+        .hero {
+            background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+            color: #fff;
+            padding: 100px 40px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        section {
+            padding: 60px 40px;
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 28px;
+            color: #1e1e2f;
+        }
+
+        .about,
+        .services,
+        .projects,
+        .team,
+        .testimonials,
+        .contact {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .about p,
+        .contact p {
+            text-align: center;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .services-grid,
+        .projects-grid,
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .testimonials blockquote {
+            background: #e8f0fe;
+            padding: 20px;
+            margin: 20px auto;
+            border-radius: 6px;
+            max-width: 700px;
+        }
+
+        .testimonials cite {
+            display: block;
+            margin-top: 10px;
+            font-style: normal;
+            color: #555;
+        }
+
+        .contact form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+
+        .contact input,
+        .contact textarea {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .contact button {
+            background: #1e1e2f;
+            color: #fff;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .contact button:hover {
+            background: #00c8ff;
+            color: #000;
+        }
+
+        footer {
+            background: #1e1e2f;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Eltohamy Code</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#team">Team</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to Eltohamy Code</h2>
+        <p>Leading the way in software development – websites, systems, and consultancy, all in one place.</p>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>Eltohamy Code was founded by Engineer Mohamed Eltohamy. We specialize in delivering comprehensive digital
+            solutions including website design, software development, and IT consultancy with a high level of
+            professionalism.</p>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="card">
+                <h3>Website Design</h3>
+                <p>We create modern, responsive websites that deliver smooth user experiences across all devices.</p>
+            </div>
+            <div class="card">
+                <h3>Software Development</h3>
+                <p>We build full-stack software systems using modern technologies tailored to client needs.</p>
+            </div>
+            <div class="card">
+                <h3>IT Consultancy</h3>
+                <p>We provide expert guidance to help you choose the best technologies and tools for your project.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>Our Projects</h2>
+        <div class="projects-grid">
+            <div class="card">
+                <h3>Educational Platform</h3>
+                <p>Online course platform with user dashboard and payment integration.</p>
+            </div>
+            <div class="card">
+                <h3>Task Management App</h3>
+                <p>A web app that helps teams organize their tasks and monitor progress.</p>
+            </div>
+            <div class="card">
+                <h3>Company Profile Website</h3>
+                <p>Professional landing page to showcase company services and values.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <h2>Client Testimonials</h2>
+        <blockquote>
+            "Working with Eltohamy Code was amazing. We received a top-notch solution on time and exactly as we
+            imagined."
+            <cite>— Ahmed Mohamed, Startup Founder</cite>
+        </blockquote>
+    </section>
+
+    <section id="team" class="team">
+        <h2>Our Team</h2>
+        <div class="team-grid">
+            <div class="card">
+                <h3>Eng. Mohamed Eltohamy</h3>
+                <p>Founder and senior software engineer with vast experience in building modern systems.</p>
+            </div>
+            <div class="card">
+                <h3>Eng. Sarah Al-Masri</h3>
+                <p>Creative UI/UX designer who focuses on crafting beautiful and functional interfaces.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>We're ready to hear your idea and turn it into a real digital product.</p>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2025 Eltohamy Code | All Rights Reserved
+    </footer>
+
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            alert("Your message has been sent successfully! We'll get back to you soon 🚀");
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>

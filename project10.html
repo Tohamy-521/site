@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NextIdea - Startup for the Future</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #ffffff;
+            color: #333;
+        }
+
+        header {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.5);
+            color: #fff;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #00f0ff;
+        }
+
+        .hero {
+            height: 100vh;
+            background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 22px;
+            max-width: 600px;
+        }
+
+        section {
+            padding: 80px 40px;
+        }
+
+        .about,
+        .vision,
+        .team,
+        .contact {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .about h2,
+        .vision h2,
+        .team h2,
+        .contact h2 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #222;
+        }
+
+        .about p,
+        .vision p,
+        .contact p {
+            text-align: center;
+            font-size: 18px;
+            max-width: 800px;
+            margin: auto;
+            color: #555;
+        }
+
+        .team-grid {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .team-member {
+            text-align: center;
+        }
+
+        .team-member img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+
+        .contact form {
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .contact input,
+        .contact textarea {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .contact button {
+            background: #111;
+            color: #fff;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .contact button:hover {
+            background: #00c8ff;
+            color: #000;
+        }
+
+        footer {
+            background: #111;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>NextIdea</h2>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#vision">Vision</a>
+            <a href="#team">Team</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Innovate Your Future</h1>
+        <p>NextIdea is a creative startup turning ideas into groundbreaking digital products.</p>
+    </div>
+
+    <section id="about" class="about">
+        <h2>About NextIdea</h2>
+        <p>Founded by Eng. Mohamed Eltohamy, our mission is to reshape the digital future by developing smart, scalable,
+            and impactful solutions.</p>
+    </section>
+
+    <section id="vision" class="vision" style="background: #f0f4f8;">
+        <h2>Our Vision</h2>
+        <p>We believe in creating technology that solves real problems, enhances human potential, and drives innovation
+            forward.</p>
+    </section>
+
+    <section id="team" class="team">
+        <h2>Meet the Team</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Mohamed">
+                <h4>Mohamed Eltohamy</h4>
+                <p>Founder & Full Stack Developer</p>
+            </div>
+            <div class="team-member">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah">
+                <h4>Sarah M.</h4>
+                <p>Product Designer</p>
+            </div>
+            <div class="team-member">
+                <img src="https://randomuser.me/api/portraits/men/64.jpg" alt="Ali">
+                <h4>Ali K.</h4>
+                <p>Frontend Engineer</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact" style="background: #f7f7f7;">
+        <h2>Contact Us</h2>
+        <p>Have an idea? Let’s bring it to life together.</p>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2025 NextIdea | Crafted by Eng. Mohamed Eltohamy
+    </footer>
+
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            alert("Thanks for reaching out! We’ll be in touch 🚀");
+            this.reset();
+        });
+    </script>
+
+</body>
+
+</html>
